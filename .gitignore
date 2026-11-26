@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+
+# Archives
+*.zip
+
+# Logs & failure artifacts
+audit.log
+screenshots/
+test-results/
+playwright-report/
+
+# Generated audit & comparison Excel outputs (keep master file Instaworkflows_Roles&Permissions.xlsx)
+reports/role_permissions_report_*.xlsx
+reports/Master_vs_Actual_Comparison_*.xlsx
+reports/comparison_report_*.xlsx
+reports/datewise_permission_changes_*.xlsx
+reports/all_days_permission_comparison.xlsx
+reports/test_*.xlsx
+reports/~$*

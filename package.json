@@ -1,0 +1,33 @@
+{
+  "name": "instaworkflows-role-audit",
+  "version": "1.0.0",
+  "description": "A production-grade, read-only Playwright (JavaScript) test automation suite designed to audit role permissions in Instaworkflows and export comprehensive findings into a formatted Excel workbook.",
+  "main": "run_audit.js",
+  "type": "module",
+  "scripts": {
+    "start": "node run_audit.js",
+    "audit": "node run_audit.js",
+    "compare": "node compare.js",
+    "compare:master": "node compare.js --master",
+    "compare:latest": "node compare.js --latest",
+    "compare:ledger": "node compare.js --ledger",
+    "compare:all": "node compare.js --all",
+    "ledger": "node compare.js --ledger",
+    "test": "node test/test_suite.js"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "automation",
+    "audit",
+    "instaworkflows",
+    "exceljs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "playwright": "^1.65.1"
+  }
+}
